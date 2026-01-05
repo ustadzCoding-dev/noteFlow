@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>NoteFlow - Aplikasi Pencatatan Modern</title>
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        />
+    </head>
+    <body>
+        <app-bar></app-bar>
+
+        <main class="main-container">
+            <section class="form-section">
+                <note-form></note-form>
+            </section>
+
+            <section class="notes-section">
+                <div class="notes-header">
+                    <h2><i class="fas fa-list"></i> Daftar Catatan</h2>
+                    <div class="notes-actions">
+                        <button id="refreshBtn" class="action-btn">
+                            <i class="fas fa-sync-alt"></i> Refresh
+                        </button>
+                        <button id="archiveToggleBtn" class="action-btn">
+                            <i class="fas fa-archive"></i> Lihat Arsip
+                        </button>
+                    </div>
+                </div>
+                <div id="notes-container" class="notes-container">
+                    <!-- Notes akan di-render di sini -->
+                </div>
+            </section>
+        </main>
+
+        <!-- Loading indicator dan notification system -->
+        <loading-indicator></loading-indicator>
+        <notification-system></notification-system>
+    </body>
+</html>
